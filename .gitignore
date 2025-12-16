@@ -1,0 +1,7 @@
+# 1. Alles ignorieren
+/target
+
+# 2. Ausnahmen definieren (mit dem !)
+!src/
+!.gitignore
+!pom.xml
